@@ -1,0 +1,1641 @@
+{
+  "cinemas": [
+    {
+      "id": "cinema1",
+      "name": "万达影城",
+      "address": "北京市朝阳区建国路88号"
+    },
+    {
+      "id": "cinema2",
+      "name": "保利国际影城",
+      "address": "北京市海淀区中关村大街1号"
+    },
+    {
+      "id": "cinema3",
+      "name": "CGV影城",
+      "address": "北京市东城区王府井大街99号"
+    }
+  ],
+  "movies": [
+    {
+      "id": "movie1",
+      "name": "复仇者联盟4",
+      "poster": "https://neeko-copilot.bytedance.net/api/text2image?prompt=Avengers%20Endgame%20movie%20poster&size=512x768"
+    },
+    {
+      "id": "movie2",
+      "name": "流浪地球2",
+      "poster": "https://neeko-copilot.bytedance.net/api/text2image?prompt=The%20Wandering%20Earth%202%20movie%20poster&size=512x768"
+    },
+    {
+      "id": "movie3",
+      "name": "满江红",
+      "poster": "https://neeko-copilot.bytedance.net/api/text2image?prompt=Full%20River%20Red%20movie%20poster&size=512x768"
+    },
+    {
+      "id": "movie4",
+      "name": "独行月球",
+      "poster": "https://neeko-copilot.bytedance.net/api/text2image?prompt=Moon%20Man%20movie%20poster&size=512x768"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "schedule1",
+      "movieId": "movie1",
+      "cinemaId": "cinema1",
+      "time": "10:00",
+      "price": 39.9
+    },
+    {
+      "id": "schedule2",
+      "movieId": "movie1",
+      "cinemaId": "cinema1",
+      "time": "13:30",
+      "price": 49.9
+    },
+    {
+      "id": "schedule3",
+      "movieId": "movie1",
+      "cinemaId": "cinema1",
+      "time": "16:45",
+      "price": 59.9
+    },
+    {
+      "id": "schedule4",
+      "movieId": "movie2",
+      "cinemaId": "cinema1",
+      "time": "11:15",
+      "price": 45.9
+    },
+    {
+      "id": "schedule5",
+      "movieId": "movie2",
+      "cinemaId": "cinema1",
+      "time": "14:45",
+      "price": 55.9
+    },
+    {
+      "id": "schedule6",
+      "movieId": "movie3",
+      "cinemaId": "cinema1",
+      "time": "10:30",
+      "price": 42.9
+    },
+    {
+      "id": "schedule7",
+      "movieId": "movie3",
+      "cinemaId": "cinema1",
+      "time": "15:00",
+      "price": 52.9
+    },
+    {
+      "id": "schedule8",
+      "movieId": "movie4",
+      "cinemaId": "cinema1",
+      "time": "12:00",
+      "price": 39.9
+    },
+    {
+      "id": "schedule9",
+      "movieId": "movie1",
+      "cinemaId": "cinema2",
+      "time": "10:00",
+      "price": 39.9
+    },
+    {
+      "id": "schedule10",
+      "movieId": "movie1",
+      "cinemaId": "cinema2",
+      "time": "13:30",
+      "price": 49.9
+    },
+    {
+      "id": "schedule11",
+      "movieId": "movie2",
+      "cinemaId": "cinema2",
+      "time": "11:15",
+      "price": 45.9
+    },
+    {
+      "id": "schedule12",
+      "movieId": "movie1",
+      "cinemaId": "cinema2",
+      "time": "14:45",
+      "price": 55.9
+    },
+    {
+      "id": "schedule13",
+      "movieId": "movie3",
+      "cinemaId": "cinema2",
+      "time": "10:30",
+      "price": 42.9
+    },
+    {
+      "id": "schedule14",
+      "movieId": "movie3",
+      "cinemaId": "cinema2",
+      "time": "15:00",
+      "price": 52.9
+    },
+    {
+      "id": "schedule15",
+      "movieId": "movie4",
+      "cinemaId": "cinema2",
+      "time": "12:00",
+      "price": 39.9
+    },
+    {
+      "id": "schedule16",
+      "movieId": "movie1",
+      "cinemaId": "cinema3",
+      "time": "10:00",
+      "price": 39.9
+    },
+    {
+      "id": "schedule17",
+      "movieId": "movie1",
+      "cinemaId": "cinema3",
+      "time": "13:30",
+      "price": 49.9
+    },
+    {
+      "id": "schedule18",
+      "movieId": "movie2",
+      "cinemaId": "cinema3",
+      "time": "11:15",
+      "price": 45.9
+    },
+    {
+      "id": "schedule19",
+      "movieId": "movie2",
+      "cinemaId": "cinema3",
+      "time": "14:45",
+      "price": 55.9
+    },
+    {
+      "id": "schedule20",
+      "movieId": "movie3",
+      "cinemaId": "cinema3",
+      "time": "10:30",
+      "price": 42.9
+    },
+    {
+      "id": "schedule21",
+      "movieId": "movie3",
+      "cinemaId": "cinema3",
+      "time": "15:00",
+      "price": 52.9
+    },
+    {
+      "id": "schedule22",
+      "movieId": "movie4",
+      "cinemaId": "cinema3",
+      "time": "12:00",
+      "price": 39.9
+    }
+  ],
+  "seats": [
+    {
+      "id": "seat1",
+      "scheduleId": "schedule1",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat2",
+      "scheduleId": "schedule1",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat3",
+      "scheduleId": "schedule1",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat4",
+      "scheduleId": "schedule1",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat5",
+      "scheduleId": "schedule1",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat6",
+      "scheduleId": "schedule1",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat7",
+      "scheduleId": "schedule1",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat8",
+      "scheduleId": "schedule1",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat9",
+      "scheduleId": "schedule1",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat10",
+      "scheduleId": "schedule1",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat11",
+      "scheduleId": "schedule1",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat12",
+      "scheduleId": "schedule1",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat13",
+      "scheduleId": "schedule1",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat14",
+      "scheduleId": "schedule1",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat15",
+      "scheduleId": "schedule1",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat16",
+      "scheduleId": "schedule2",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat17",
+      "scheduleId": "schedule2",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat18",
+      "scheduleId": "schedule2",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat19",
+      "scheduleId": "schedule2",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat20",
+      "scheduleId": "schedule2",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat21",
+      "scheduleId": "schedule2",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat22",
+      "scheduleId": "schedule2",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat23",
+      "scheduleId": "schedule2",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat24",
+      "scheduleId": "schedule2",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat25",
+      "scheduleId": "schedule2",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat26",
+      "scheduleId": "schedule2",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat27",
+      "scheduleId": "schedule2",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat28",
+      "scheduleId": "schedule2",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat29",
+      "scheduleId": "schedule2",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat30",
+      "scheduleId": "schedule2",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat31",
+      "scheduleId": "schedule3",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat32",
+      "scheduleId": "schedule3",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat33",
+      "scheduleId": "schedule3",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat34",
+      "scheduleId": "schedule3",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat35",
+      "scheduleId": "schedule3",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat36",
+      "scheduleId": "schedule3",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat37",
+      "scheduleId": "schedule3",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat38",
+      "scheduleId": "schedule3",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat39",
+      "scheduleId": "schedule3",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat40",
+      "scheduleId": "schedule3",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat41",
+      "scheduleId": "schedule3",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat42",
+      "scheduleId": "schedule3",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat43",
+      "scheduleId": "schedule3",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat44",
+      "scheduleId": "schedule3",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat45",
+      "scheduleId": "schedule3",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat46",
+      "scheduleId": "schedule4",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat47",
+      "scheduleId": "schedule4",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat48",
+      "scheduleId": "schedule4",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat49",
+      "scheduleId": "schedule4",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat50",
+      "scheduleId": "schedule4",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat51",
+      "scheduleId": "schedule4",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat52",
+      "scheduleId": "schedule4",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat53",
+      "scheduleId": "schedule4",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat54",
+      "scheduleId": "schedule4",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat55",
+      "scheduleId": "schedule4",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat56",
+      "scheduleId": "schedule4",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat57",
+      "scheduleId": "schedule4",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat58",
+      "scheduleId": "schedule4",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat59",
+      "scheduleId": "schedule4",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat60",
+      "scheduleId": "schedule4",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat61",
+      "scheduleId": "schedule5",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat62",
+      "scheduleId": "schedule5",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat63",
+      "scheduleId": "schedule5",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat64",
+      "scheduleId": "schedule5",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat65",
+      "scheduleId": "schedule5",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat66",
+      "scheduleId": "schedule5",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat67",
+      "scheduleId": "schedule5",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat68",
+      "scheduleId": "schedule5",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat69",
+      "scheduleId": "schedule5",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat70",
+      "scheduleId": "schedule5",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat71",
+      "scheduleId": "schedule5",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat72",
+      "scheduleId": "schedule5",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat73",
+      "scheduleId": "schedule5",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat74",
+      "scheduleId": "schedule5",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat75",
+      "scheduleId": "schedule5",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat76",
+      "scheduleId": "schedule6",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat77",
+      "scheduleId": "schedule6",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat78",
+      "scheduleId": "schedule6",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat79",
+      "scheduleId": "schedule6",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat80",
+      "scheduleId": "schedule6",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat81",
+      "scheduleId": "schedule6",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat82",
+      "scheduleId": "schedule6",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat83",
+      "scheduleId": "schedule6",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat84",
+      "scheduleId": "schedule6",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat85",
+      "scheduleId": "schedule6",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat86",
+      "scheduleId": "schedule6",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat87",
+      "scheduleId": "schedule6",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat88",
+      "scheduleId": "schedule6",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat89",
+      "scheduleId": "schedule6",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat90",
+      "scheduleId": "schedule6",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat91",
+      "scheduleId": "schedule7",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat92",
+      "scheduleId": "schedule7",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat93",
+      "scheduleId": "schedule7",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat94",
+      "scheduleId": "schedule7",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat95",
+      "scheduleId": "schedule7",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat96",
+      "scheduleId": "schedule7",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat97",
+      "scheduleId": "schedule7",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat98",
+      "scheduleId": "schedule7",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat99",
+      "scheduleId": "schedule7",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat100",
+      "scheduleId": "schedule7",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat101",
+      "scheduleId": "schedule7",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat102",
+      "scheduleId": "schedule7",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat103",
+      "scheduleId": "schedule7",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat104",
+      "scheduleId": "schedule7",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat105",
+      "scheduleId": "schedule7",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat106",
+      "scheduleId": "schedule8",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat107",
+      "scheduleId": "schedule8",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat108",
+      "scheduleId": "schedule8",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat109",
+      "scheduleId": "schedule8",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat110",
+      "scheduleId": "schedule8",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat111",
+      "scheduleId": "schedule8",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat112",
+      "scheduleId": "schedule8",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat113",
+      "scheduleId": "schedule8",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat114",
+      "scheduleId": "schedule8",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat115",
+      "scheduleId": "schedule8",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat116",
+      "scheduleId": "schedule8",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat117",
+      "scheduleId": "schedule8",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat118",
+      "scheduleId": "schedule8",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat119",
+      "scheduleId": "schedule8",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat120",
+      "scheduleId": "schedule8",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat121",
+      "scheduleId": "schedule9",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat122",
+      "scheduleId": "schedule9",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat123",
+      "scheduleId": "schedule9",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat124",
+      "scheduleId": "schedule9",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat125",
+      "scheduleId": "schedule9",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat126",
+      "scheduleId": "schedule9",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat127",
+      "scheduleId": "schedule9",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat128",
+      "scheduleId": "schedule9",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat129",
+      "scheduleId": "schedule9",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat130",
+      "scheduleId": "schedule9",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat131",
+      "scheduleId": "schedule9",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat132",
+      "scheduleId": "schedule9",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat133",
+      "scheduleId": "schedule9",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat134",
+      "scheduleId": "schedule9",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat135",
+      "scheduleId": "schedule9",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat136",
+      "scheduleId": "schedule10",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat137",
+      "scheduleId": "schedule10",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat138",
+      "scheduleId": "schedule10",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat139",
+      "scheduleId": "schedule10",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat140",
+      "scheduleId": "schedule10",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat141",
+      "scheduleId": "schedule10",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat142",
+      "scheduleId": "schedule10",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat143",
+      "scheduleId": "schedule10",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat144",
+      "scheduleId": "schedule10",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat145",
+      "scheduleId": "schedule10",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat146",
+      "scheduleId": "schedule10",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat147",
+      "scheduleId": "schedule10",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat148",
+      "scheduleId": "schedule10",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat149",
+      "scheduleId": "schedule10",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat150",
+      "scheduleId": "schedule10",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat151",
+      "scheduleId": "schedule11",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat152",
+      "scheduleId": "schedule11",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat153",
+      "scheduleId": "schedule11",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat154",
+      "scheduleId": "schedule11",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat155",
+      "scheduleId": "schedule11",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat156",
+      "scheduleId": "schedule11",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat157",
+      "scheduleId": "schedule11",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat158",
+      "scheduleId": "schedule11",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat159",
+      "scheduleId": "schedule11",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat160",
+      "scheduleId": "schedule11",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat161",
+      "scheduleId": "schedule11",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat162",
+      "scheduleId": "schedule11",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat163",
+      "scheduleId": "schedule11",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat164",
+      "scheduleId": "schedule11",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat165",
+      "scheduleId": "schedule11",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat166",
+      "scheduleId": "schedule12",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat167",
+      "scheduleId": "schedule12",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat168",
+      "scheduleId": "schedule12",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat169",
+      "scheduleId": "schedule12",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat170",
+      "scheduleId": "schedule12",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat171",
+      "scheduleId": "schedule12",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat172",
+      "scheduleId": "schedule12",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat173",
+      "scheduleId": "schedule12",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat174",
+      "scheduleId": "schedule12",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat175",
+      "scheduleId": "schedule12",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat176",
+      "scheduleId": "schedule12",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat177",
+      "scheduleId": "schedule12",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat178",
+      "scheduleId": "schedule12",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat179",
+      "scheduleId": "schedule12",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat180",
+      "scheduleId": "schedule12",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat181",
+      "scheduleId": "schedule13",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat182",
+      "scheduleId": "schedule13",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat183",
+      "scheduleId": "schedule13",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat184",
+      "scheduleId": "schedule13",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat185",
+      "scheduleId": "schedule13",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat186",
+      "scheduleId": "schedule13",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat187",
+      "scheduleId": "schedule13",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat188",
+      "scheduleId": "schedule13",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat189",
+      "scheduleId": "schedule13",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat190",
+      "scheduleId": "schedule13",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat191",
+      "scheduleId": "schedule13",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat192",
+      "scheduleId": "schedule13",
+      "row": "C",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat193",
+      "scheduleId": "schedule13",
+      "row": "C",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat194",
+      "scheduleId": "schedule13",
+      "row": "C",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat195",
+      "scheduleId": "schedule13",
+      "row": "C",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat196",
+      "scheduleId": "schedule14",
+      "row": "A",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat197",
+      "scheduleId": "schedule14",
+      "row": "A",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat198",
+      "scheduleId": "schedule14",
+      "row": "A",
+      "col": 3,
+      "status": "sold"
+    },
+    {
+      "id": "seat199",
+      "scheduleId": "schedule14",
+      "row": "A",
+      "col": 4,
+      "status": "available"
+    },
+    {
+      "id": "seat200",
+      "scheduleId": "schedule14",
+      "row": "A",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat201",
+      "scheduleId": "schedule14",
+      "row": "B",
+      "col": 1,
+      "status": "available"
+    },
+    {
+      "id": "seat202",
+      "scheduleId": "schedule14",
+      "row": "B",
+      "col": 2,
+      "status": "available"
+    },
+    {
+      "id": "seat203",
+      "scheduleId": "schedule14",
+      "row": "B",
+      "col": 3,
+      "status": "available"
+    },
+    {
+      "id": "seat204",
+      "scheduleId": "schedule14",
+      "row": "B",
+      "col": 4,
+      "status": "sold"
+    },
+    {
+      "id": "seat205",
+      "scheduleId": "schedule14",
+      "row": "B",
+      "col": 5,
+      "status": "available"
+    },
+    {
+      "id": "seat206",
+      "scheduleId": "schedule14",
+      "row": "C",
+      "col": 1,
+      "status": "available"
+    }
+  ]
+}
